@@ -1,9 +1,9 @@
 {
   "agent": "york-autotype",
   "status": "alive",
-  "timestamp": "2026-12-09T03:28:55Z",
+  "timestamp": "2026-12-09T20:17:17Z",
   "repo": "digitaldesignerjazz/york-autotype",
-  "run_id": "48221185745",
+  "run_id": "48395879588",
   "mesh_ready": true,
   "message": "York Autotype node is online and mesh-capable"
 }
